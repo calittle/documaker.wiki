@@ -7,4 +7,4 @@ Welcome to the documaker wiki - Tips and Tricks for Documaker.
 * TBD
 
 # Documaker Enterprise Only
-* TBD
+* [Archiver](https://github.com/calittle/documaker/wiki/Documaker-Enterprise-Archiver)
